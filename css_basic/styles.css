@@ -1,0 +1,22 @@
+article {
+    flex:2;
+    overflow-y: auto;
+}
+
+article{
+    flex:1;
+    overflow-y: auto;
+}
+
+body{
+    flex-direction: column;
+}
+
+body, main{
+    display: flex;
+}
+
+main{
+    flex-direction: row;
+    flex:auto
+}
